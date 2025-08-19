@@ -20,7 +20,7 @@ emailInput.addEventListener("blur", () => {
 //Two different event listeners
 const form = document.getElementById("lform");
 form.addEventListener("submit", (e) => {
-  e.preventDefault(); // prevent default for validation
+  e.preventDefault(); 
   validateForm();
 });
 
@@ -49,12 +49,12 @@ function validateForm() {
 
   if (!email.includes("@") || !email.includes(".")) {
     valid = false;
-    message += "Please enter a valid email address.\n";
+    message += "Please enter a valid email address.";
   }
 
   if (password.length < 6) {
     valid = false;
-    message += "Password must be at least 6 characters long.\n";
+    message += "Password must be at least 6 characters long.";
   }
 
   if (!valid) {
